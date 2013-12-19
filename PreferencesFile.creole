@@ -1,0 +1,18 @@
+= Preferences file =
+
+Veusz keeps its settings, including any added plugins in a per-user preferences file (or in the registry on Windows). Sometimes, entries in this file can stop Veusz from starting. For example, an invalid plugin may do this. To solve the startup problem, you can delete the preferences.
+
+== Unix ==
+On Linux and Unix, the preferences are typically located in {{{~/.config/veusz.org/veusz.conf}}}
+
+Delete this file (with care!) when Veusz is not running to reset the preferences.
+
+== Mac OS X ==
+A typical location in Mac OS X for the preferences is {{{~/Library/Preferences/org.veusz.veusz.plist}}}
+
+Delete this file (with care!) when Veusz is not running to reset the preferences.
+
+== Windows ==
+In Windows, the registry is used to store the preferences. The standard location is {{{HKEY_CURRENT_USER\Software\veusz.org\veusz}}}
+
+Without Veusz running, use regedit to find this key (on the left hand panel), right click, then choose delete. Note that you can break your Windows installation with regedit (as I'm sure you already know), so be careful!
