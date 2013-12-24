@@ -29,4 +29,4 @@ There are three types of axis:
  # The axis-function widget creates an axis where the scale is not linear or logarithmic, based on a function f(t) provided by the user. The function must be monotonic, however, although the user can provide minimum and maximum values of t to make it monotonic. This widget has two modes: it can be an independent axis or it can have its numerical values linked to a different axis via the function. The second mode is useful to have two axes on the same plot measuring related quantities (e.g. frequency and wavelength).
 
 == Plotting widgets ==
-There are several types of plotting widgets ([[plotters]]) which plot data or add other things on a graph. Plotters typically take an axis as a setting, which is the axis used to plot the data on the graph (default x and y).
+There are several types of plotting widgets ([[Plotting-widgets]]) which plot data or add other things on a graph. Plotters typically take an axis as a setting, which is the axis used to plot the data on the graph (default x and y).
