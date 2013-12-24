@@ -87,7 +87,7 @@ class FieldCombo(ImportField):
         items: items in drop-down box
         editable: whether user can enter their own value."""
 }}}
-The attribute {{{name}}} of {{{Field}}} objects must follow the [[http://docs.python.org/reference/lexical_analysis.html#identifiers|standard Python rules]] for identifiers.
+The attribute {{{name}}} of {{{Field}}} objects must follow the [[http://docs.python.org/reference/lexical_analysis.html#identifiers]] for identifiers.
 
 In versions of Veusz 1.9 or greater, this list is a lot longer; also, some options have been deprecated. See PluginFields.
 
