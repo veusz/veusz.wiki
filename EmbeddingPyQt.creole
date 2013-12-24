@@ -1,0 +1,82 @@
+= How to embed Veusz in another PyQt application =
+
+Here is a simple program which embeds a Veusz plot window in another Qt widget. The {{{SimpleWindow}}} class provides a simple plot containing a document.
+{{{
+import sys
+from math import pi
+
+import PyQt4.QtCore as QtCore
+import PyQt4.QtGui as QtGui
+
+from veusz.windows.simplewindow import SimpleWindow
+from veusz.document import CommandInterface
+
+class VeuszWin(SimpleWindow):
+    """A veusz window displaying a sin function."""
+
+    def __init__(self, title):
+        SimpleWindow.__init__(self, title)
+
+        # send commands to this object to modify the window
+        # the commands are from the standard veusz api
+        ifc = self.interface = CommandInterface(self.document)
+
+        # a basic plot win a sin function
+        ifc.To( ifc.Add('page') )
+        ifc.To( ifc.Add('graph') )
+        ifc.Add('function', name='myfunc')
+
+        ifc.Set( 'myfunc/function', 'sin(x)' )
+        ifc.Set( 'x/max', pi*2 )
+
+class MainWindow(QtGui.QWidget):
+    """Put veusz window in layout with push button."""
+
+    def __init__(self):
+        QtGui.QWidget.__init__(self)
+
+        lt = QtGui.QVBoxLayout()
+        self.veuszwin = VeuszWin("")
+        lt.addWidget(self.veuszwin)
+        self.button = QtGui.QPushButton("hi there")
+        lt.addWidget(self.button)
+        self.setLayout(lt)
+        self.connect(self.button, QtCore.SIGNAL('clicked()'),
+                     self.slotClicked)
+
+    def slotClicked(self):
+        filename = 'out.png'
+        print "Writing", filename
+        self.veuszwin.interface.Export(filename)
+
+if __name__ == '__main__':
+    app = QtGui.QApplication(sys.argv)
+
+    win = MainWindow()
+    win.show()
+
+    app.exec_()
+}}}
+
+The {{{SimpleWindow}}} class has some useful methods:
+{{{
+    def enableToolbar(self, enable=True):
+        """Enable or disable the zoom toolbar in this window."""
+            
+    def setZoom(self, zoom):
+        """Zoom(zoom)
+
+        Set the plot zoom level:
+        This is a number to for the zoom from 1:1 or
+        'page': zoom to page
+        'width': zoom to fit width
+        'height': zoom to fit height
+        """
+
+    def setAntiAliasing(self, ison):
+        """AntiAliasing(ison)
+
+        Switches on or off anti aliasing in the plot."""
+}}}
+
+Note that by embedding Veusz, your program needs to be compatible with the terms of the GPL license.
