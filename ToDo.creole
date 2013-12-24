@@ -1,0 +1,29 @@
+= To Do =
+== Bug fixes ==
+ * An entry
+
+== User interface enhancements ==
+ * Make highlighting of axis better so you can see axis line as formatting changed
+ * Multiple select in data view window - (done - in 1.12)
+ * Delete using linked files in data view window - (done - in 1.12)
+ * Better Console interface. maybe merged with IPython (For example, Spyder's console window is grate)
+ * Simple text editor, which enable to run the code in it in the internal console. Somtime it's fun to write simple functions that do some of the job.
+
+== Plotting enhancement ==
+ * Add 45 degrees angle option to axis label rotation (done - in 1.13)
+ * Per page sizes (done - in 1.13)
+ * Ternary plots (done - in 1.13)
+ * Split axes (done)
+ * Related axes (done)
+ * Points with fill as colorbar (done in 1.14)
+ * Non-orth points with size proportional to dataset (done)
+ * Text labels on non orth points
+ * Plots with different projections for RA, Dec
+ * Pie charts
+ * Allow datasets to be used as Axis for non-evenly distributed data
+
+== Other changes ==
+ * XYZ plotting
+ * Add DPI option for SVG, PS, PDF output (done in 1.14)
+ * Per-document element changeset tracking - see Ben's patch
+ * Financial charts?
