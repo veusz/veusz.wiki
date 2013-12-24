@@ -1,0 +1,7 @@
+= Embedding Veusz in Calc and Excel =
+Here are Add-Ins to  "embed" Veusz in Calc and Excel:
+|=Application |=Add-In File |=Instructions |
+|Calc |[[http://www.isfh.de/institut_solarforschung/files/veuszaddin.oxt]] |Double-click on the file to install it. |
+|Excel |[[http://www.isfh.de/institut_solarforschung/files/veuszaddin.xla]] |[[http://www.isfh.de/institut_solarforschung/files/addin_installation.png]] |
+
+Written by Stefan Eidelloth (software@isfh.de)
