@@ -8,12 +8,12 @@ Commas or spaces separate the dataset names and the error bar specifiers. They a
 The list of dataset names and error bars is known as the data ''descriptor''.
 
 == Example descriptors ==
-|| {{{x y}}} || x and y with no errors  || 2 columns for 2 datasets ||
-|| {{{x,+-}}}|| x with symmetric errors  || 2 columns for single dataset  ||
-|| {{{y + -}}} || y with asymmetric errors || 3 columns for dataset ||
-|| {{{x[1:5]+,-}}}|| x_1 to x_5, each with asymmetric errors ||15 columns in total ||
-|| {{{x y +-}}} || x with no errors, y with symmetric errors ||3 columns in total ||
-|| {{{,x,y,-,+}}} || skip first column, x with no errors, y followed by negative then postive error bars || 5 columns in total ||
+| {{{x y}}} | x and y with no errors  | 2 columns for 2 datasets |
+| {{{x,+-}}}| x with symmetric errors  | 2 columns for single dataset  |
+| {{{y + -}}} | y with asymmetric errors | 3 columns for dataset |
+| {{{x[1:5]+,-}}}| x_1 to x_5, each with asymmetric errors |15 columns in total |
+| {{{x y +-}}} | x with no errors, y with symmetric errors |3 columns in total |
+| {{{,x,y,-,+}}} | skip first column, x with no errors, y followed by negative then postive error bars | 5 columns in total |
 
 == Descriptors inside input files ==
 Rather than giving dataset names in the import dialog, they can be given in the file using a descriptor statement. Multiple descriptor statements can be used to read multiple sets of data, e.g.
@@ -42,9 +42,9 @@ Dataset names can by default contain the characters A-Z, a-z, 0-9 and _. If you 
 A file can contain different types of data. To specify the type of data you, put the type specified immediately after the dataset name in round brackets, e.g. {{{x(float)}}}, {{{labels(text)}}} or {{{y(float),+-}}}. By default numeric data is assumed.
 
 The following data types are supported:
-|| {{{numeric}}}, {{{float}}} or {{{number}}} || Standard numerical data, supporting floating point (e.g. -1.23e-10). Special values nan and inf signify not-a-number or infinity. Veusz ignores {{{nan}}} and {{{inf}}} when plotting, causing a break in the line joining points. ||
-|| {{{text}}} or {{{string}}} || Text data for use in labels. If the column contains spaces, tabs or comment characters, the text in the file should be surrounded by quotation marks (e.g. {{{"text"}}} or {{{'text'}}}). Python formatting is used for text quoting - see [http://docs.python.org/reference/lexical_analysis.html#string-literals] ||
-|| {{{date}}} or {{{time}}} || A time, date or combined data and time. The format read is standard ISO 8601 date/time formatting. Dates are in the format {{{YYYY-MM-DD}}}. Times are in the format {{{HH:MM:SS.ss}}}. Combined data and times use {{{YYYY-MMM-DDTHH:MM:SS.ss}}}, where {{{T}}} is optional between the date and the time. The data are converted to a floating point number in seconds (seconds since or before 1st January 2009). Change the axis to {{{datetime}}} format to show the floating point values as dates or times.||
+| {{{numeric}}}, {{{float}}} or {{{number}}} | Standard numerical data, supporting floating point (e.g. -1.23e-10). Special values nan and inf signify not-a-number or infinity. Veusz ignores {{{nan}}} and {{{inf}}} when plotting, causing a break in the line joining points. |
+| {{{text}}} or {{{string}}} | Text data for use in labels. If the column contains spaces, tabs or comment characters, the text in the file should be surrounded by quotation marks (e.g. {{{"text"}}} or {{{'text'}}}). Python formatting is used for text quoting - see [http://docs.python.org/reference/lexical_analysis.html#string-literals] |
+| {{{date}}} or {{{time}}} | A time, date or combined data and time. The format read is standard ISO 8601 date/time formatting. Dates are in the format {{{YYYY-MM-DD}}}. Times are in the format {{{HH:MM:SS.ss}}}. Combined data and times use {{{YYYY-MMM-DDTHH:MM:SS.ss}}}, where {{{T}}} is optional between the date and the time. The data are converted to a floating point number in seconds (seconds since or before 1st January 2009). Change the axis to {{{datetime}}} format to show the floating point values as dates or times.|
 
 Error bars are only supported for numerical data.
 
