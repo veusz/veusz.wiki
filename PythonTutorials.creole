@@ -17,7 +17,7 @@
  * Run Spyder: Start => Python(x,y) =>  Spyder => Spyder
  * Open veusz_main.py  with Spyder ( e.g. c:\veusz-1.14\veusz_main.py)
  * Press F5, select the option "Execute in a new dedicated Python interpreter" and click Ok.
- * If you use other [[Python editors|http://wiki.python.org/moin/PythonEditors]], please make sure to [[replace taps by four spaces|http://www.python.org/dev/peps/pep-0008/]].
+ * If you use other [[Python editors|http://wiki.python.org/moin/PythonEditors]], please make sure to [[replace tabs by four spaces|http://www.python.org/dev/peps/pep-0008/]].
 
 == Getting started with the Python language ==
  * Python Tutorials: http://docs.python.org/tutorial/
