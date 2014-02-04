@@ -9,15 +9,15 @@
  * Please see the INSTALL file for further details
 
 == Run Veusz from source code on Windows ==
- * Install [[http://code.google.com/p/pythonxy/wiki/Downloads|Python(x,y)]]  (You can select the [[http://pypi.python.org/pypi/pip|pip tool]] to be included in the list of installed components.)
- * Download the [[http://home.gna.org/veusz/downloads/|Veusz source code]] and unzip it:
-  * Unzip the *.tar.gz file (e.g. with [[http://www.7zip.org|7zip]])
+ * Install [[Python(x,y)|http://code.google.com/p/pythonxy/wiki/Downloads]]  (You can select the [[pip tool|http://pypi.python.org/pypi/pip]] to be included in the list of installed components.)
+ * Download the [[Veusz source code|http://home.gna.org/veusz/downloads/]] and unzip it:
+  * Unzip the *.tar.gz file (e.g. with [[7zip|http://www.7zip.org]])
   * Go to the created subfolder, the dist folder and unzip the *.tar file
   * Copy the folder veusz-x.xy to a place of your choice (e.g. to c:\)
  * Run Spyder: Start => Python(x,y) =>  Spyder => Spyder
  * Open veusz_main.py  with Spyder ( e.g. c:\veusz-1.14\veusz_main.py)
  * Press F5, select the option "Execute in a new dedicated Python interpreter" and click Ok.
- * If you use other [[http://wiki.python.org/moin/PythonEditors|Python editors]], please make sure to [[http://www.python.org/dev/peps/pep-0008/|replace taps by four spaces]].
+ * If you use other [[Python editors|http://wiki.python.org/moin/PythonEditors]], please make sure to [[replace taps by four spaces|http://www.python.org/dev/peps/pep-0008/]].
 
 == Getting started with the Python language ==
  * Python Tutorials: http://docs.python.org/tutorial/
