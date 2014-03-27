@@ -6,7 +6,7 @@ Tools plugins are introduced in Veusz 1.9 to allow the user to add code to Veusz
  * Save files and export plots
 The Python code for any plugins can be added in the preferences dialog box.
 
-A tools plugin uses the standard Veusz embedding interface to manipulate the document. The standard Veusz commands can be accessed with the {{{interface}}} object (e.g. {{{interface.Export('page.png')}}}). The object-based API can be accessed from the {{{interface.Root}}} object, as described in [[test|www.google.com]] [[EmbeddingPython|https://github.com/jeremysanders/veusz/wiki/EmbeddingPython]]. Here is an example tools plugin which searches and replaces markers in xy widgets (point plotters):
+A tools plugin uses the standard Veusz embedding interface to manipulate the document. The standard Veusz commands can be accessed with the {{{interface}}} object (e.g. {{{interface.Export('page.png')}}}). The object-based API can be accessed from the {{{interface.Root}}} object, as described in [[EmbeddingPython|https://github.com/jeremysanders/veusz/wiki/EmbeddingPython]]. Here is an example tools plugin which searches and replaces markers in xy widgets (point plotters):
 {{{
 import veusz.plugins as plugins
 
