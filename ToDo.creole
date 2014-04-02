@@ -6,7 +6,7 @@
  * Make highlighting of axis better so you can see axis line as formatting changed
  * Multiple select in data view window - (done - in 1.12)
  * Delete using linked files in data view window - (done - in 1.12)
- * Better Console interface. maybe merged with IPython (For example, Spyder's console window is grate)
+ * Better Console interface. maybe merged with IPython (For example, Spyder's console window is great)
  * Simple text editor, which enable to run the code in it in the internal console. Somtime it's fun to write simple functions that do some of the job.
 
 == Plotting enhancement ==
