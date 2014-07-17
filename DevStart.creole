@@ -14,7 +14,7 @@ Next, construct a virtualenv. Modern versions of virtualenv don't require the {{
 
 {{{
 ~$ virtualenv --no-site-packages sandbox
-~$ source virtualenv/bin/activate
+~$ source sandbox/bin/activate
 }}}
 
 Because the virtualenv has no access to site packages we now need to install Veusz's pre-requisites within the sandbox (everything excepy numpy is optional, and ipython isn't a requirement of veusz at all - I simply include it as it's a common aid to development):
