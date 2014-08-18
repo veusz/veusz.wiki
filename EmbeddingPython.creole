@@ -117,7 +117,7 @@ function = graph.Add('function', function='x**2')
 time.sleep(2)
 function.function.val = 'x**3'
 #  this is the same if the widgets have the default names
-Root.page1.graph1.function1.function.val = 'x**3'
+embed.Root.page1.graph1.function1.function.val = 'x**3'
 }}}
 If the document contains a page called "page1" then {{{Root.page1}}} is the object representing the page. Similarly, {{{Root.page1.graph1}}} is a graph called {{{graph1}}} in the page. You can also use dictionary-style indexing to get child widgets, e.g. Root['page1']['graph1']. This style is easier to use if the names of widgets contain spaces or if widget names shadow methods or properties of the Node object, i.e. if you do not control the widget names.
 
