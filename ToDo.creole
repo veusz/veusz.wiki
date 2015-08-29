@@ -27,3 +27,4 @@
  * Add DPI option for SVG, PS, PDF output (done in 1.14)
  * Per-document element changeset tracking - see Ben's patch
  * Financial charts?
+ * Add en-dash to Latex subset
