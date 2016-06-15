@@ -1,5 +1,5 @@
 = Import plugins =
-Veusz supports user defined plugins for loading data from arbitrary files. If you have a special data format for loading then a plugin is a perfect way to get the data quickly into Veusz. To load the plugin, add it to the Plugins tab in the Preferences dialog box, giving the filename for the plugin. Alternatively, you can provide the {{{---plugin}}} command line option to load a plugin when starting Veusz.
+Veusz supports user defined plugins for loading data from arbitrary files. If you have a special data format for loading then a plugin is a perfect way to get the data quickly into Veusz. To load the plugin, add it to the Plugins tab in the Preferences dialog box, giving the filename for the plugin. Alternatively, you can provide the {{{--plugin}}} command line option to load a plugin when starting Veusz.
 
 A plugin consists of a class which inherits from {{{veusz.plugins.ImportPlugin}}}. For Veusz versions of 1.13 or earlier, an instance of this class should be appended to {{{veusz.plugins.importpluginregistry}}}, but this usage is deprecated. For Veusz versions of 1.14 or later, then the class itself should be added to the registry list.
 
