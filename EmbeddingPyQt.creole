@@ -5,11 +5,15 @@ Here is a simple program which embeds a Veusz plot window in another Qt widget. 
 import sys
 from math import pi
 
-import PyQt4.QtCore as QtCore
-import PyQt4.QtGui as QtGui
-
 from veusz.windows.simplewindow import SimpleWindow
 from veusz.document import CommandInterface
+
+# this workaround for a bug is required for Veusz<=1.24
+# import veusz.setting
+# veusz.setting.transient_settings['unsafe_mode'] = False
+
+import PyQt4.QtCore as QtCore
+import PyQt4.QtGui as QtGui
 
 class VeuszWin(SimpleWindow):
     """A veusz window displaying a sin function."""
