@@ -31,7 +31,7 @@ Originally Veusz was focused on a combined command line (for speed) and GUI. I h
     * Could have more documentation.
 
 == Why doesn't Veusz do XYZ? ==
-Veusz might well do that if you let me know and I have time. I welcome suggestions and I do implement many of them. If you'd like to write some code yourself, please do, but I would prefer if you discuss it with me first. The best place to ask is on the [[mailing list|https://mail.gna.org/listinfo/veusz-discuss/]].
+Veusz might well do that if you let me know and I have time. I welcome suggestions and I do implement many of them. If you'd like to write some code yourself, please do, but I would prefer if you discuss it with me first. The best place to ask is on [[reddit|https://www.reddit.com/r/Veusz/]].
 
 == Veusz is too slow - what can I do? ==
 Some (small) speed problems come from the fact that Veusz is written in Python, which can be a relatively slow language. Veusz is often faster than other Python-based plotting packages, however. Other speed issues are due to the Qt library itself. Veusz can be slow with antialiasing switched on and lots of points plotted. Qt uses antialiasing to smooth the appearance of the plot on the screen. Right-click on the plot or go to the Preferences dialog box to disable antialiasing.
