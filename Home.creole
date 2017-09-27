@@ -1,12 +1,12 @@
 = Veusz wiki =
 
-{{http://barmag.net/wiki-images/veusz_64.png}} Welcome to the Veusz wiki. Veusz ([[http://home.gna.org/veusz/]]) is a GUI scientific plotting and graphing package. It is designed to produce publication-ready Postscript or PDF output. It runs under Linux/Unix, Windows or Mac OS X.
+{{https://raw.githubusercontent.com/veusz/veusz/master/icons/veusz_64.png}} Welcome to the Veusz wiki. Veusz ([[https://veusz.github.io/]]]) is a GUI scientific plotting and graphing package. It is designed to produce publication-ready Postscript or PDF output. It runs under Linux/Unix, Windows or Mac OS X.
 
 This site is designed to provide an easy to edit documentation.
 
 == Links ==
- * [[http://home.gna.org/veusz/]] Veusz homepage
- * [[http://download.gna.org/veusz/?M=D]] Veusz downloads
+ * [[https://veusz.github.io/]] Veusz homepage
+ * [[https://veusz.github.io/download/]] Veusz downloads
 
 == General help ==
  * [[FAQs]] - Frequently asked questions about Veusz
