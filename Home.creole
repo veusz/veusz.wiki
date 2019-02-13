@@ -9,6 +9,7 @@ This site is designed to provide an easy to edit documentation.
  * [[https://veusz.github.io/download/]] Veusz downloads
 
 == General help ==
+ * [[https://veusz.github.io/docs/manual/]] - Documentation
  * [[FAQs]] - Frequently asked questions about Veusz
  * [[TipsAndTricks]] - Clever ways of doing things
  * [[Widgets]] - plots are built out of Widgets - here we list them and [[Plotting widgets]]
