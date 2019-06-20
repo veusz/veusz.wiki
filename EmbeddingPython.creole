@@ -48,7 +48,8 @@ print "Done!"
 # close the window (this is not strictly necessary)
 g.Close()
 }}}
-The embed interface has the methods listed in the command line interface listed in the Veusz manual http://home.gna.org/veusz/docs/manual.html
+The embed interface has the methods listed in the command line interface listed in the Veusz manual 
+https://veusz.github.io/docs/manual
 
 Multiple Windows are supported by creating more than one {{{Embedded}}} object. Other useful methods include:
 
