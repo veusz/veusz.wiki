@@ -1,5 +1,7 @@
 *Note, this could break with any future changes in the Veusz system, but works as of v1.24.*
 
+**Note this doesn't work in recent veusz versions, as you can change the default palette within the program in Edit->Custom Definitions->Colors. See https://github.com/veusz/veusz/issues/339**
+
 Using the plugin system of Veusz, one can customize the list of colors available within the GUI as desired. To do so, simply create a file such as the following, replacing the list of colors with any list you desire:
 
 ```python
