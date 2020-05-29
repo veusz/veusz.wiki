@@ -35,7 +35,7 @@ Example: Suppose you have 3 files with the name as 'temp_300_degree.profile', 't
 ```
 import os
 current_dir=os.getcwd()
-collection = [500, 600, 700]
+collection = [300, 400, 500]
 
 AddImportPath('%s' % current_dir)
 ExportPath = '%s' % current_dir
@@ -45,13 +45,46 @@ ExportPath = '%s' % current_dir
 for x in collection:
     filename='temp_%s_degree' % x
     ImportFileCSV('%s.profile' % filename, delimiter = ' ', readrows=False, dsprefix='', dssuffix='', linked=True, encoding='utf_8', renames={})
-    Export('%s/images/%s.png' % (ExportPath, filename), color=True, page=0, dpi=100, antialias=True, quality=85, backcolor='#ffffff00', pdfdpi=150, svgtextastext=False)
+    Export('%s/%s.png' % (ExportPath, filename), color=True, page=0, dpi=100, antialias=True, quality=85, backcolor='#ffffff00', pdfdpi=150, svgtextastext=False)
 ```
 **STEP-5:** Import this above 'autoplot-script.py' file by executing following command. (If the console window is not showing, you can open it from the menu bar (Menu bar --> View --> Windows --> Console window). 
 `exec(open("./autoplot-script.py").read())`
 
 It will save the X-Y plot for all the three files in png formate in the folder where the .vsz file is saved.
 
+Several more complex tasks can be achieve using such scripts. Here is one more example, where you wish to plot an XY plot of data of some file, then fit it in a linear cure (a+b*x). You have created one such plot for one file and you wish to process several other files in batch mode. It is also desired to output values of fitting parameter 'a' and 'b' in a text file, parameter.txt. The following script does the above task.
+```
+import os
+current_dir=os.getcwd()
+
+collection = [300, 400, 500]
+
+AddImportPath('%s' % current_dir)
+ExportPath = '%s' % current_dir
+
+f= open("fit_parameters.txt","w+")
+f.write("a b \n")
+
+#range([start], stop[, step])
+#for x in range (200, 900, 100):
+for x in collection:
+    filename='temp_%s_degree' % x
+    ImportFileCSV('%s.profile' % filename, delimiter = ' ', readrows=False, dsprefix='', dssuffix='', linked=True, encoding='utf_8', renames={})
+
+    #Name of base page, graph, and fit widget is page1, graph1, and fit1, respectively. 
+    graph = Root.page1.graph1        
+    graph.fit1.Action('fit')  #Equivalent to clicking on 'Fit Function' button given in 'Properties' of fit widget.
+    fit_parameters = graph.fit1.values.val
+    print(fit_parameters)
+    a1 = fit_parameters["a"]
+    b1 = fit_parameters["b"]     
+    
+    f.write("%s %f %f \n" % (x, c1, c2))
+    Export('%s/images/%s.png' % (ExportPath, filename), color=True, page=0, dpi=100, antialias=True, quality=85, backcolor='#ffffff00', pdfdpi=150, svgtextastext=False)
+
+f.close()
+``` 
+For more details on using VEUSZ from the command line, see https://veusz.github.io/docs/manual/api.html 
 ## How to create Histograms in VEUSZ?
 
 ## How to edit/modify existing data set?
