@@ -23,9 +23,6 @@ day  temperature
 To avoid this issue, VEUSZ provides an option of add a prefix or suffix in the name coulom-headers in the data import dialogue box. For instance, while importing the above mentioned two files, you can add suffix '_June' and '_July' to the first and second file, respectively. It will change the coulomn headers of first file to 'day_June' and 'temperature_June' and that of second file to 'day_July' and 'temperature_July'.
 
 
-
-## How to create Histograms in VEUSZ?
-
 ## How to write a basic script to process multiple files in batch mode?
 If you import a second file with same column headers as that of first one, it will replace the data of first file and VEUSZ will immediately show the updated plot for the data of second file. This fact can be used to process multiple files in batch mode. 
 Example: Suppose you have 3 files with the name as 'temp_300_degree.profile', 'temp_400_degree.profile', and 'temp_500_degree.profile', and you wish to generate an X-Y graph using column-1 and column-2 of these files. It can be  achieved in an automated way by following steps:
@@ -54,6 +51,8 @@ for x in collection:
 `exec(open("./autoplot-script.py").read())`
 
 It will save the X-Y plot for all the three files in png formate in the folder where the .vsz file is saved.
+
+## How to create Histograms in VEUSZ?
 
 ## How to edit/modify existing data set?
 
