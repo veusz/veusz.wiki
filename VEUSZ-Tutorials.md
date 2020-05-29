@@ -30,9 +30,11 @@ To avoid this issue, VEUSZ provides an option of add a prefix or suffix in the n
 If you import a second file with same column headers as that of first one, it will replace the data of first file and VEUSZ will immediately show the updated plot for the data of second file. This fact can be used to process multiple files in batch mode. 
 Example: Suppose you have 3 files with the name as 'temp_300_degree.profile', 'temp_400_degree.profile', and 'temp_500_degree.profile', and you wish to generate an X-Y graph using column-1 and column-2 of these files. It can be  achieved in an automated way by following steps:
 
-**STEP-1:** Import one of these files and create the graph in your desired fashion. 
+**STEP-1:** Import one of these files and create the graph in your desired fashion.
+ 
 **STEP-2:** Save the .vsz file.
-**STEP-3:**Create a new 'autoplot-script.py' file using any text-editor in the same location where your .vsz file is placed. 
+
+**STEP-3:** Create a new 'autoplot-script.py' file using any text editor in the same location where your .vsz file is placed. 
 ```
 import os
 current_dir=os.getcwd()
@@ -48,15 +50,10 @@ for x in collection:
     ImportFileCSV('%s.profile' % filename, delimiter = ' ', readrows=False, dsprefix='', dssuffix='', linked=True, encoding='utf_8', renames={})
     Export('%s/images/%s.png' % (ExportPath, filename), color=True, page=0, dpi=100, antialias=True, quality=85, backcolor='#ffffff00', pdfdpi=150, svgtextastext=False)
 ```
-**STEP=5:** Open the console view from the menu bar (Menu bar --> View --> Windows --> Console window)
-**STEP-5:** Import this above 'autoplot-script.py' file by executing following command:
+**STEP-5:** Import this above 'autoplot-script.py' file by executing following command. (If the console window is not showing, you can open it from the menu bar (Menu bar --> View --> Windows --> Console window). 
 `exec(open("./autoplot-script.py").read())`
 
-It will save the X-Y plot for all the three file in png formate in folder where the .vsz file is saved.
-
-
-
-
+It will save the X-Y plot for all the three files in png formate in the folder where the .vsz file is saved.
 
 ## How to edit/modify existing data set?
 
