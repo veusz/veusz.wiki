@@ -12,6 +12,7 @@ Firstly, I wrote it because I needed it. I've not found any other software as ea
 Originally Veusz was focused on a combined command line (for speed) and GUI. I have started using the GUI almost completely recently.
 
 === Advantages ===
+    * Can plot 2D as well as 3D plots.
     * Easy to use GUI based on the high quality Qt library.
     * Portable, runs on a number of systems.
     * Free, in terms of cost and freedom.
@@ -26,7 +27,6 @@ Originally Veusz was focused on a combined command line (for speed) and GUI. I h
     * LaTeX-like text rendering.
 
 === Disadvantages ===
-    * Has no 3D plotting, but can plot 2D colour images and contours.
     * Probably too difficult for the average person with no scientific/maths/computing experience to use.
     * Could have more documentation.
 
