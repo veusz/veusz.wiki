@@ -1,4 +1,10 @@
-This page provides tutorials on doing basic tasks in VEUSZ.
+This page provides tutorials on doing basic tasks in VEUSZ. 
+
+You are welcome to contribute to further improve the contents of this page. 
+* If you know a better/another method to perform these tasks, feel free to add it below the already explained method. You may give them headings as 'Method-1' and 'Method-2'.
+* You can also improve the existing answer by adding your comments at the end of these answers. 
+* You can also add your own questions and answer them. 
+
 
 ## How to import multiple data files in VEUSZ?
 The procedure for importing multiple data files in VEUSZ is same as that for a single file. However, VEUSZ requires the column-headers to be unique. It means that these data files should not contain data with same column-headers. For example,
