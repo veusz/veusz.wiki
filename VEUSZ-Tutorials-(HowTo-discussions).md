@@ -103,4 +103,29 @@ For more details on using VEUSZ from the command line, see https://veusz.github.
 
 ## How to edit/modify existing data set?
 
-## How to create new data using editing data?
+## How to create new data?
+ You can create new data using **Create dataset** wizard. To open this wizard, navigate to menu bar and then choose **Data --> Create..** . 
+Here there are two sections- (1) Method of creating dataset (2) Dataset values or expressions. The first section lets you choose one of three methods to create a dataset. In the second section you provide required details to create this dataset. These three methods are described below:
+
+### 1. Value or range:
+You can use this method to create a dataset with a constant value or range of natural numbers.
+
+**Example 1 (Constant value)**: To create a dataset with a name "New_Data" such as New_Data = {1,1,1,1,1,1,1,1,1,1}, fill the following value in the given boxes and then click on 'Create' button.
+Name = New_Data  
+Number of steps =10
+Value = 1
+
+**Example 2 (Range of natural numbers)**: To create a dataset with a name "New_Data" such as New_Data = {1,2,3,4,5,6,7,8,9,10}, fill following value in the given boxes, and then click on 'Create' button.
+Name = New_Data  
+Number of steps =10
+Value = 1:10
+
+### 2. Parametric (as an expression of t):
+Use this method to create a data using an expression in 't'. Terms are self-explanatory. For example, if t = `0` to `5` in `10` steps is used then VEUSZ will evaluate t at the interval of ((5-0)/10)) = 0.5, starting from 0.5 till 5, i.e., at {0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5}. Note that the function will not be evaluated at the lower bound. Enter your expression in 'Value' box. Expressions are in Python NumPy syntax and can include the usual mathematical functions, e.g., sin(t), exp(t), log(t) etc. 
+Example: The following dataset will be generated if 't = 0 to 5 in 10 steps' is used with 'Value = t**2' : {0.25, 1, 2.25, 4, 6.25, 9, 12.25, 16, 20.25, 25}.
+
+### 3. Expression using existing dataset:
+As the title suggests, use this method to create data using existing data. For example, you have a dataset 'X_data' and you wish to create a new data 'X_data_2' such as X_data_2 = X_data*X_data. To achieve this, enter `X_data*X_data` in 'Value'. 
+
+ 
+ 
