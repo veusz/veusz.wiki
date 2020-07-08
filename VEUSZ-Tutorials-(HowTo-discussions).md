@@ -64,7 +64,7 @@ exec(open("./autoplot-script.py").read())
 
 It will save the X-Y plot for all the three files in png format in the folder where the .vsz file is saved.
 
-**ANOTHER EXAMPLE: **
+**ANOTHER EXAMPLE:**
 
 VEUSZ has very robust scripting capabilities and you can perform very complex tasks using such scripts. Here is one more example, where you wish to plot an XY plot of data of the same above-mentioned file, then fit it in a linear curve (a+b*x). You have created one such plot for one data file and you wish to process several other data files in batch mode. It is also desired to output values of fitting parameter 'a' and 'b' in a text file, fir_parameter.txt. The following script does the above task.
 ```
