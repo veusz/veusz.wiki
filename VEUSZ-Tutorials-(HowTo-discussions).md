@@ -99,9 +99,6 @@ for x in collection:
 f.close()
 ``` 
 For more details on using VEUSZ from the command line, see https://veusz.github.io/docs/manual/api.html 
-## How to create Histograms in VEUSZ?
-
-## How to edit/modify existing data set?
 
 ## How to create new data?
  You can create new data using **Create dataset** wizard. To open this wizard, navigate to menu bar and then choose **Data --> Create..** . 
@@ -127,5 +124,9 @@ Example: The following dataset will be generated if 't = 0 to 5 in 10 steps' is 
 ### 3. Expression using existing dataset:
 As the title suggests, use this method to create data using existing data. For example, you have a dataset 'X_data' and you wish to create a new data 'X_data_2' such as X_data_2 = X_data*X_data. To achieve this, enter `X_data*X_data` in 'Value'. 
 
+
+## How to create Histograms in VEUSZ?
+
+## How to edit/modify existing data set?
  
  
