@@ -29,7 +29,7 @@ Because the venv has no access to site packages we now need to install Veusz's p
 Optional requirements for some functionalities can be installed as below:
 
 {{{
-(sandbox)~$ pip install h5py astropy dbus-python iminuit Ghostscript Sphinx
+(sandbox)~$ pip install h5py astropy dbus-python iminuit==1.5.4 Ghostscript Sphinx
 (sandbox)~$ cd ~/sandbox && git clone https://github.com/jeremysanders/pyemf && cd pyemf && pip setup.py install && cd ~/sandbox
 }}}
 
