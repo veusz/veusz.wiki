@@ -4,13 +4,14 @@ The following instructions assume a computer running Ubuntu (tested on 20.04) wi
 
 == Pre-requisites ==
 
-Firstly, we require several development packages (my apologies if I miss any pre-requisites here -- I probably will as I've got a lot of dev stuff on my machine already and it's quite hard to keep track of it all - if you find any packages missing, please add them!):
+Firstly, we require several development packages:
 
 {{{
 ~$ sudo apt update -y
 ~$ sudo apt install -y \
-          libqt5core5a libqt5dbus5 libqt5gui5 libqt5svg5 libqt5widgets5 libqt5xml5 \
-          qt5-qmake qtbase5-dev qt5-default git
+          qt5-qmake qt5-default \
+          build-essential python3-dev python3-venv \
+          libdbus-1-dev libdbus-glib-1-dev
 }}}
 
 Next, construct a venv.
@@ -29,13 +30,14 @@ Because the venv has no access to site packages we now need to install Veusz's p
 Optional requirements for some functionalities can be installed as below:
 
 {{{
-(sandbox)~$ pip install h5py astropy dbus-python iminuit==1.5.4 Ghostscript Sphinx
-(sandbox)~$ cd ~/sandbox && git clone https://github.com/jeremysanders/pyemf && cd pyemf && pip setup.py install && cd ~/sandbox
+(sandbox)~$ pip install h5py astropy iminuit Ghostscript Sphinx
+(sandbox)~$ pip install dbus-python
+(sandbox)~$ cd ~/sandbox && git clone https://github.com/jeremysanders/pyemf && cd pyemf && python setup.py install && cd ~
 }}}
 
 If all of the above action finished successfully, you can go to "Installation".
 
-If you use an older {{{easy_install}}}/{{{pip}}} environment, the setup.py scripts for SIP and !PyQt5 may not run by default.  
+If you use an older {{{easy_install}}}/{{{pip}}} environment, the setup.py scripts for !SIP and !PyQt may not run by default.  
 In this case, fix the installations as below (note: the {{{make}}} portions will take a ''long'' time):
 
 {{{
@@ -57,9 +59,10 @@ In this case, fix the installations as below (note: the {{{make}}} portions will
 Now we clone the latest version of Veusz from [[https://github.com/jeremysanders/veusz|Jeremy's GitHub repository]], and install it into the virtualenv sandbox we created above:
 
 {{{
-(sandbox)~$ git clone https://github.com/jeremysanders/veusz.git
+(sandbox)~$ git clone https://github.com/jeremysanders/veusz
 (sandbox)~$ cd veusz
-(sandbox)~/veusz$ python setup.py install
+(sandbox)~/veusz$ python setup.py build
+(sandbox)~/veusz$ sudo ~/sandbox/bin/python setup.py install
 }}}
 
 At this point you should be able to launch the sandboxed copy of veusz using:
@@ -82,7 +85,8 @@ At some point in the future you will likely wish to pull in changes from the mas
 ~$ source sandbox/bin/activate
 (sandbox)~$ cd veusz
 (sandbox)~/veusz$ git pull
-(sandbox)~/veusz$ python setup.py install
+(sandbox)~/veusz$ python setup.py build
+(sandbox)~/veusz$ sudo ~/sandbox/bin/python setup.py install
 }}}
 
 The last step isn't strictly necessary, but if the Veusz setup.py is updated in future to include additional requirements it might pull those in automatically.
@@ -92,5 +96,5 @@ The last step isn't strictly necessary, but if the Veusz setup.py is updated in 
 Should you wish to remove everything created above and start from scratch, it's easy (this is one of the major advantages of working in a virtualenv sandbox):
 
 {{{
-~$ rm -fr sandbox/ veusz/
+~$ rm -rf sandbox/ veusz/
 }}}
