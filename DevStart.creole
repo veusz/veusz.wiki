@@ -106,9 +106,9 @@ Should you wish to remove everything created above and start from scratch, it's 
 === Preparations ===
 1. Install Git (https://git-scm.com/downloads)
 
-2. Install Python3 (https://www.python.org/downloads/)
+2. Install Python3 (https://www.python.org/downloads)
 
-3. Install Qt 5.9.x (https://download.qt.io/archive/qt/). Note: check to install "MSVC 2017"
+3. Install Qt 5.9.x (https://download.qt.io/archive/qt ). Note: check to install "MSVC 2017"
 
 4. Add path to "qmake.exe" as "QMAKE_EXE" in the user environment variable. For example, the path is typically "C:\Qt\Qt5.9.9\msvc2017_64\bin\qmake.exe" with Qt 5.9.9.
 
