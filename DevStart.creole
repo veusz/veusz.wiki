@@ -119,7 +119,6 @@ C:\Users\user> python3 -m venv sandbox
 C:\Users\user> sandbox\Scripts\activate.bat
 (sandbox) C:\Users\user> pip install numpy sip==5.5.0 PyQt5 pyqt5-tools
 (sandbox) C:\Users\user> pip install h5py astropy iminuit Ghostscript Sphinx
-(sandbox) C:\Users\user> pip install dbus-python
 (sandbox) C:\Users\user> cd sandbox
 (sandbox) C:\Users\user\sandbox> git clone https://github.com/jeremysanders/pyemf
 (sandbox) C:\Users\user\sandbox> cd pyemf
