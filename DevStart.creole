@@ -11,7 +11,7 @@ Firstly, we require several development packages:
 {{{
 ~$ sudo apt update -y
 ~$ sudo apt install -y \
-          qt5-qmake qt5-default \
+          qt5-qmake qt5-default python3-pyqt5.qtsvg \
           build-essential python3-dev python3-venv \
           libdbus-1-dev libdbus-glib-1-dev
 }}}
@@ -102,21 +102,50 @@ Should you wish to remove everything created above and start from scratch, it's 
 }}}
 
 == on Microsoft Windows ==
+=== Preparation ===
+ (Assuming Windows 10 64bit)
+=== Install Git ===
+#     Go to https://git-scm.com/downloads, and download the latest installer.
+#     Install Git with installer wizard, allowing all the settings default.
 
-=== Preparations ===
-1. Install Git (https://git-scm.com/downloads)
+=== Install Python3 ===
+#     Go to download page (https://www.python.org/downloads), and download the latest installer.
+#     Execute the installer, and check "Add Python 3.x to PATH"
+#     Install Now
 
-2. Install Python3 (https://www.python.org/downloads)
+=== Install Visual Studio Build Tools ===
+#     Download Visual Studio Build Tools installer from [[https://aka.ms/AA363al|here]] (Deep link)
+#     Execute the installer, and continue
+#     Check "Visual Studio Build Tools 2017" (may be shown at the left-upper panel) and install it.
 
-3. Install Qt 5.9.x (https://download.qt.io/archive/qt ). Note: check to install "MSVC 2017"
+=== Install Qt 5.9.x (This is an example case for 5.9.9) ===
+#     Download Qt installer from [[https://download.qt.io/archive/qt/5.9/5.9.9/qt-opensource-windows-x86-5.9.9.exe|here]] (Deep link)
+#     Execute the installer
+#     1st page ("Welcome to the Qt 5.9.9 installer"): Click Left bottom "Settings".
+#     In the settings page, switch radiobutton to "Manual proxy configuration", and just fill "0" in the FTP proxy box, and click "OK".
+#     1st page again: => Click "Next".
+#     2nd page ("Settings - Qt 5.9.9"): Click Next
+#     3rd page ("Install folder"): Click Next
+#     4th page ("Select components"): Check "MSVC 2017 64-bit" in "Qt 5.9.9" and go Next. All the other components can be unchecked.
+#     5th page ("License agreement"): Read the license and check "I have read and agree ...." and go Next.
+#     6th page ("Start menu shortcut"): Click Next
+#     7th page ("Ready to install"): Click Install
 
-4. Add path to "qmake.exe" as "QMAKE_EXE" in the user environment variable. For example, the path is typically "C:\Qt\Qt5.9.9\msvc2017_64\bin\qmake.exe" with Qt 5.9.9.
-
-5. Create venv and install python modules. Note that "pyqt5-tools" is needed in Windows.
-
+=== Add path === 
+*     Check the path to the "qmake.exe" in your environment. Typically, it may be "C:\Qt\Qt5.9.9\msvc2017_64\bin\qmake.exe", or "C:\Users\username>set QMAKE_EXE=C:\Qt\Qt5.9.9\5.9.9\msvc2017_64\bin\qmake.exe"
+*     Windows button > type 'cmd' > Enter (Command prompt will run). Execute command like below (change the path to that of your case):
 {{{
-C:\Users\user> python3 -m venv sandbox
-C:\Users\user> sandbox\Scripts\activate.bat
+C:\Users\username> set QMAKE_EXE=C:\Qt\Qt5.9.9\msvc2017_64\bin\qmake.exe
+}}}
+* You can also do it by GUI: Windows button > type 'env' > Edit environment variables for your account > created QMAKE_EXE and fill in the path to "qmake.exe".
+
+=== Install Python dependencies ===
+In Command prompt:
+{{{
+cd %userprofile%
+python -m venv sandbox
+sandbox\Scripts\activate.bat
+(sandbox) C:\Users\user> python -m pip install --upgrade pip
 (sandbox) C:\Users\user> pip install numpy sip==5.5.0 PyQt5 pyqt5-tools
 (sandbox) C:\Users\user> pip install h5py astropy iminuit Ghostscript Sphinx
 (sandbox) C:\Users\user> cd sandbox
@@ -125,8 +154,22 @@ C:\Users\user> sandbox\Scripts\activate.bat
 (sandbox) C:\Users\user\sandbox\pyemf> python setup.py install
 }}}
 
-=== Installation ===
+=== Build and install === 
 {{{
+(sandbox) cd %userprofile%
+(sandbox) C:\Users\user> git clone https://github.com/jeremysanders/veusz
+(sandbox) C:\Users\user> cd veusz
 (sandbox) C:\Users\user\veusz> python setup.py build
 (sandbox) C:\Users\user\veusz> python setup.py install
 }}}
+
+=== Launch app === 
+{{{
+(sandbox) veusz
+}}}
+
+=== Trouble shooting ===
+*    "Could not find qmake executable"
+      -> The path to "qmake.exe" is not set or wrong.
+*    "building 'veusz.helpers.threed' extension error: [WinError 2] The system cannot find the file specified."
+      -> The path to C++ build tools may not be set or wrong.
