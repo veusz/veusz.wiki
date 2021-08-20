@@ -132,12 +132,13 @@ Should you wish to remove everything created above and start from scratch, it's 
 #     7th page ("Ready to install"): Click Install
 
 === Add path === 
-*     Check the path to the "qmake.exe" in your environment. Typically, it may be "C:\Qt\Qt5.9.9\msvc2017_64\bin\qmake.exe", or "C:\Users\username>set QMAKE_EXE=C:\Qt\Qt5.9.9\5.9.9\msvc2017_64\bin\qmake.exe"
+*     Check the path to the "qmake.exe" in your environment. 
+      Typically, it may be "C:\Qt\Qt5.9.9\5.9.9\msvc2017_64\bin\qmake.exe"
 *     Windows button > type 'cmd' > Enter (Command prompt will run). Execute command like below (change the path to that of your case):
 {{{
-C:\Users\username> set QMAKE_EXE=C:\Qt\Qt5.9.9\msvc2017_64\bin\qmake.exe
+C:\Users\username> set QMAKE_EXE=C:\Qt\Qt5.9.9\5.9.9\msvc2017_64\bin\qmake.exe
 }}}
-* You can also do it by GUI: Windows button > type 'env' > Edit environment variables for your account > created QMAKE_EXE and fill in the path to "qmake.exe".
+* You can also do it by GUI: Windows button > type 'env' > Edit environment variables for your account > created QMAKE_EXE and fill in the path to qmake.exe.
 
 === Install Python dependencies ===
 In Command prompt:
