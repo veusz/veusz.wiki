@@ -58,7 +58,7 @@ In this case, fix the installations as below (note: the {{{make}}} portions will
 
 === Installation ===
 
-Now we clone the latest version of Veusz from [[https://github.com/jeremysanders/veusz|Jeremy's GitHub repository]], and install it into the virtualenv sandbox we created above:
+Now we clone the latest version of Veusz from https://github.com/jeremysanders/veusz, and install it into the virtualenv sandbox we created above:
 
 {{{
 (sandbox)~$ git clone https://github.com/jeremysanders/veusz
@@ -114,12 +114,12 @@ Should you wish to remove everything created above and start from scratch, it's 
 #     Install Now
 
 === Install Visual Studio Build Tools ===
-#     Download Visual Studio Build Tools installer from [[https://aka.ms/AA363al|here]] (Deep link)
+#     Download Visual Studio Build Tools installer from https://aka.ms/AA363al (Deep link)
 #     Execute the installer, and continue
 #     Check "Visual Studio Build Tools 2017" (may be shown at the left-upper panel) and install it.
 
 === Install Qt 5.9.x (This is an example case for 5.9.9) ===
-#     Download Qt installer from [[https://download.qt.io/archive/qt/5.9/5.9.9/qt-opensource-windows-x86-5.9.9.exe|here]] (Deep link)
+#     Download Qt installer from https://download.qt.io/archive/qt/5.9/5.9.9/qt-opensource-windows-x86-5.9.9.exe (Deep link)
 #     Execute the installer
 #     1st page ("Welcome to the Qt 5.9.9 installer"): Click Left bottom "Settings".
 #     In the settings page, switch radiobutton to "Manual proxy configuration", and just fill "0" in the FTP proxy box, and click "OK".
