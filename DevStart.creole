@@ -31,7 +31,7 @@ Next, construct a venv.
 Because the venv has no access to site packages we now need to install Veusz's pre-requisites within the sandbox:
 
 {{{
-(sandbox)~$ pip install numpy sip==5.5.0 PyQt5 
+(sandbox)~$ pip install numpy sip PyQt5 
 }}}
 
 Optional requirements for some functionalities can be installed as below:
@@ -152,7 +152,7 @@ cd %userprofile%
 python -m venv sandbox
 sandbox\Scripts\activate.bat
 (sandbox) C:\Users\user> python -m pip install --upgrade pip
-(sandbox) C:\Users\user> pip install numpy sip==5.5.0 PyQt5 pyqt5-tools
+(sandbox) C:\Users\user> pip install numpy sip PyQt5 pyqt5-tools
 (sandbox) C:\Users\user> pip install h5py astropy iminuit Ghostscript Sphinx
 (sandbox) C:\Users\user> cd sandbox
 (sandbox) C:\Users\user\sandbox> git clone https://github.com/jeremysanders/pyemf
