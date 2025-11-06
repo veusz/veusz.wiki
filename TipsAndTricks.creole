@@ -5,9 +5,9 @@
 
 == Exporting multiple 1-D datasets as columns in a CSV file ==
  * If you have multiple (numerical or computed) 1-D datasets (e.g. called 'one', 'two' and 'three') which you want to export as columns in CSV format, open the console window and type:
-'''
-savetxt('myvariables.csv',column_stack((GetData('one')[0], GetData("two")[0], GetData("three")[0])), header='Exported values of one, two three',delimiter=',')
-'''
+
+{{{savetxt('myvariables.csv',column_stack((GetData('one')[0], GetData("two")[0], GetData("three")[0])), header='Exported values of one, two three',delimiter=',')}}}
+
 and in the current directory you should find the file myvariables.csv, with the specified header as the first line commented out with a '#' character.
 
 == Style sheets ==
