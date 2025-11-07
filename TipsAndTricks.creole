@@ -8,7 +8,7 @@
 
 {{{savetxt('myvariables.csv',column_stack((GetData('one')[0], GetData('two')[0], GetData('three')[0])), header='Exported values of one, two three',delimiter=',')}}}
 
-and in the current directory you should find the file {{{myvariables.csv}}}, with the specified header as the first line commented out with a '#' character.
+and in the current directory you should find the file {{{myvariables.csv}}}, with the specified header as the first line commented out with a '#' character.You can make multiline comments by including line breaks ('\n') in the header string.
 
 == Style sheets ==
  * If you are dealing with lots of similar data plots make a style sheet, you can apply it each time you import data and it saves painstakingly tweaking it each time 
